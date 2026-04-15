@@ -81,5 +81,3 @@ The system also transmits data to IoT platforms, allowing users to monitor value
 * AI-based irrigation optimization
 
 
-## Author
-Kokil Agarwal
